@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Amritanshu Kishor</h2>
+<h2 align="left">Hi! My name is Amritanshu Kishor</h2>
 
 # About : 
 I am a 3rd Year undergraduate student at <a href="https://theoxford.edu/engineering/"><b>The Oxford College of Engineering, Bengaluru</b></a>, pursuing a Bachelor of Engineering in Computer Science. My academic interests revolve around Artificial Intelligence, Machine Learning, Data Structures, Algorithms, and research-driven innovation. <img src="https://github.com/rajput2107/rajput2107/blob/master/Assets/Rocket.gif" height="20px"/>
